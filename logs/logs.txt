@@ -1,0 +1,304 @@
+Epoch 0 --> D_loss: 1.542 | G_loss: 0.865 | Time: 0.522
+Epoch 1 --> D_loss: 0.050 | G_loss: 3.276 | Time: 0.176
+Epoch 2 --> D_loss: 0.013 | G_loss: 4.438 | Time: 0.163
+Epoch 3 --> D_loss: 0.006 | G_loss: 5.119 | Time: 0.169
+Epoch 4 --> D_loss: 0.004 | G_loss: 5.618 | Time: 0.167
+Epoch 5 --> D_loss: 0.003 | G_loss: 6.006 | Time: 0.165
+Epoch 6 --> D_loss: 0.002 | G_loss: 6.324 | Time: 0.166
+Epoch 7 --> D_loss: 0.001 | G_loss: 6.596 | Time: 0.165
+Epoch 8 --> D_loss: 0.001 | G_loss: 6.832 | Time: 0.186
+Epoch 9 --> D_loss: 0.001 | G_loss: 7.042 | Time: 0.165
+Epoch 10 --> D_loss: 0.001 | G_loss: 7.234 | Time: 0.168
+Epoch 11 --> D_loss: 0.001 | G_loss: 7.410 | Time: 0.165
+Epoch 12 --> D_loss: 0.001 | G_loss: 7.572 | Time: 0.168
+Epoch 13 --> D_loss: 0.000 | G_loss: 7.721 | Time: 0.164
+Epoch 14 --> D_loss: 0.000 | G_loss: 7.858 | Time: 0.165
+Epoch 15 --> D_loss: 0.000 | G_loss: 7.986 | Time: 0.167
+Epoch 16 --> D_loss: 0.000 | G_loss: 8.105 | Time: 0.165
+Epoch 17 --> D_loss: 0.000 | G_loss: 8.216 | Time: 0.165
+Epoch 18 --> D_loss: 0.000 | G_loss: 8.321 | Time: 0.163
+Epoch 19 --> D_loss: 0.000 | G_loss: 8.419 | Time: 0.166
+Epoch 20 --> D_loss: 0.000 | G_loss: 8.512 | Time: 0.162
+Epoch 21 --> D_loss: 0.000 | G_loss: 8.601 | Time: 0.166
+Epoch 22 --> D_loss: 0.000 | G_loss: 8.685 | Time: 0.171
+Epoch 23 --> D_loss: 0.000 | G_loss: 8.765 | Time: 0.160
+Epoch 24 --> D_loss: 0.000 | G_loss: 8.843 | Time: 0.165
+Epoch 25 --> D_loss: 0.000 | G_loss: 8.917 | Time: 0.160
+Epoch 26 --> D_loss: 0.000 | G_loss: 8.988 | Time: 0.161
+Epoch 27 --> D_loss: 0.000 | G_loss: 9.057 | Time: 0.166
+Epoch 28 --> D_loss: 0.000 | G_loss: 9.124 | Time: 0.166
+Epoch 29 --> D_loss: 0.000 | G_loss: 9.188 | Time: 0.164
+Epoch 30 --> D_loss: 0.000 | G_loss: 9.250 | Time: 0.164
+Epoch 31 --> D_loss: 0.000 | G_loss: 9.310 | Time: 0.159
+Epoch 32 --> D_loss: 0.000 | G_loss: 9.368 | Time: 0.164
+Epoch 33 --> D_loss: 0.000 | G_loss: 9.424 | Time: 0.163
+Epoch 34 --> D_loss: 0.000 | G_loss: 9.480 | Time: 0.162
+Epoch 35 --> D_loss: 0.000 | G_loss: 9.533 | Time: 0.168
+Epoch 36 --> D_loss: 0.000 | G_loss: 9.586 | Time: 0.167
+Epoch 37 --> D_loss: 0.000 | G_loss: 9.637 | Time: 0.161
+Epoch 38 --> D_loss: 0.000 | G_loss: 9.687 | Time: 0.157
+Epoch 39 --> D_loss: 0.000 | G_loss: 9.736 | Time: 0.166
+Epoch 40 --> D_loss: 0.000 | G_loss: 9.783 | Time: 0.168
+Epoch 41 --> D_loss: 0.000 | G_loss: 9.830 | Time: 0.166
+Epoch 42 --> D_loss: 0.000 | G_loss: 9.876 | Time: 0.161
+Epoch 43 --> D_loss: 0.000 | G_loss: 9.921 | Time: 0.165
+Epoch 44 --> D_loss: 0.000 | G_loss: 9.965 | Time: 0.162
+Epoch 45 --> D_loss: 0.000 | G_loss: 10.008 | Time: 0.164
+Epoch 46 --> D_loss: 0.000 | G_loss: 10.049 | Time: 0.162
+Epoch 47 --> D_loss: 0.000 | G_loss: 10.091 | Time: 0.168
+Epoch 48 --> D_loss: 0.000 | G_loss: 10.131 | Time: 0.165
+Epoch 49 --> D_loss: 0.000 | G_loss: 10.170 | Time: 0.163
+Epoch 50 --> D_loss: 0.000 | G_loss: 10.209 | Time: 0.162
+Epoch 51 --> D_loss: 0.000 | G_loss: 10.246 | Time: 0.166
+Epoch 52 --> D_loss: 0.000 | G_loss: 10.283 | Time: 0.166
+Epoch 53 --> D_loss: 0.000 | G_loss: 10.320 | Time: 0.165
+Epoch 54 --> D_loss: 0.000 | G_loss: 10.356 | Time: 0.165
+Epoch 55 --> D_loss: 0.000 | G_loss: 10.391 | Time: 0.161
+Epoch 56 --> D_loss: 0.000 | G_loss: 10.426 | Time: 0.162
+Epoch 57 --> D_loss: 0.000 | G_loss: 10.461 | Time: 0.164
+Epoch 58 --> D_loss: 0.000 | G_loss: 10.495 | Time: 0.163
+Epoch 59 --> D_loss: 0.000 | G_loss: 10.529 | Time: 0.165
+Epoch 60 --> D_loss: 0.000 | G_loss: 10.562 | Time: 0.169
+Epoch 61 --> D_loss: 0.000 | G_loss: 10.595 | Time: 0.165
+Epoch 62 --> D_loss: 0.000 | G_loss: 10.627 | Time: 0.161
+Epoch 63 --> D_loss: 0.000 | G_loss: 10.658 | Time: 0.166
+Epoch 64 --> D_loss: 0.000 | G_loss: 10.689 | Time: 0.168
+Epoch 65 --> D_loss: 0.000 | G_loss: 10.720 | Time: 0.165
+Epoch 66 --> D_loss: 0.000 | G_loss: 10.750 | Time: 0.166
+Epoch 67 --> D_loss: 0.000 | G_loss: 10.780 | Time: 0.169
+Epoch 68 --> D_loss: 0.000 | G_loss: 10.809 | Time: 0.166
+Epoch 69 --> D_loss: 0.000 | G_loss: 10.838 | Time: 0.162
+Epoch 70 --> D_loss: 0.000 | G_loss: 10.866 | Time: 0.166
+Epoch 71 --> D_loss: 0.000 | G_loss: 10.895 | Time: 0.174
+Epoch 72 --> D_loss: 0.000 | G_loss: 10.922 | Time: 0.170
+Epoch 73 --> D_loss: 0.000 | G_loss: 10.950 | Time: 0.164
+Epoch 74 --> D_loss: 0.000 | G_loss: 10.977 | Time: 0.166
+Epoch 75 --> D_loss: 0.000 | G_loss: 11.003 | Time: 0.172
+Epoch 76 --> D_loss: 0.000 | G_loss: 11.029 | Time: 0.169
+Epoch 77 --> D_loss: 0.000 | G_loss: 11.055 | Time: 0.162
+Epoch 78 --> D_loss: 0.000 | G_loss: 11.081 | Time: 0.166
+Epoch 79 --> D_loss: 0.000 | G_loss: 11.107 | Time: 0.164
+Epoch 80 --> D_loss: 0.000 | G_loss: 11.132 | Time: 0.164
+Epoch 81 --> D_loss: 0.000 | G_loss: 11.156 | Time: 0.167
+Epoch 82 --> D_loss: 0.000 | G_loss: 11.181 | Time: 0.166
+Epoch 83 --> D_loss: 0.000 | G_loss: 11.205 | Time: 0.166
+Epoch 84 --> D_loss: 0.000 | G_loss: 11.229 | Time: 0.177
+Epoch 85 --> D_loss: 0.000 | G_loss: 11.253 | Time: 0.165
+Epoch 86 --> D_loss: 0.000 | G_loss: 11.276 | Time: 0.164
+Epoch 87 --> D_loss: 0.000 | G_loss: 11.300 | Time: 0.173
+Epoch 88 --> D_loss: 0.000 | G_loss: 11.323 | Time: 0.168
+Epoch 89 --> D_loss: 0.000 | G_loss: 11.345 | Time: 0.167
+Epoch 90 --> D_loss: 0.000 | G_loss: 11.368 | Time: 0.168
+Epoch 91 --> D_loss: 0.000 | G_loss: 11.391 | Time: 0.170
+Epoch 92 --> D_loss: 0.000 | G_loss: 11.413 | Time: 0.164
+Epoch 93 --> D_loss: 0.000 | G_loss: 11.435 | Time: 0.166
+Epoch 94 --> D_loss: 0.000 | G_loss: 11.456 | Time: 0.166
+Epoch 95 --> D_loss: 0.000 | G_loss: 11.478 | Time: 0.165
+Epoch 96 --> D_loss: 0.000 | G_loss: 11.499 | Time: 0.176
+Epoch 97 --> D_loss: 0.000 | G_loss: 11.521 | Time: 0.166
+Epoch 98 --> D_loss: 0.000 | G_loss: 11.542 | Time: 0.165
+Epoch 99 --> D_loss: 0.000 | G_loss: 11.562 | Time: 0.175
+Epoch 100 --> D_loss: 0.000 | G_loss: 11.583 | Time: 0.173
+Epoch 0 --> D_loss: 1.169 | G_loss: 0.793 | Time: 0.529
+Epoch 1 --> D_loss: 0.934 | G_loss: 1.552 | Time: 0.171
+Epoch 2 --> D_loss: 0.243 | G_loss: 2.687 | Time: 0.181
+Epoch 3 --> D_loss: 0.099 | G_loss: 3.325 | Time: 0.171
+Epoch 4 --> D_loss: 0.062 | G_loss: 3.713 | Time: 0.163
+Epoch 5 --> D_loss: 0.033 | G_loss: 4.223 | Time: -0.467
+Epoch 6 --> D_loss: 0.016 | G_loss: 4.708 | Time: 0.173
+Epoch 7 --> D_loss: 0.009 | G_loss: 5.141 | Time: 0.165
+Epoch 8 --> D_loss: 0.005 | G_loss: 5.612 | Time: 0.163
+Epoch 9 --> D_loss: 0.004 | G_loss: 5.871 | Time: 0.159
+Epoch 10 --> D_loss: 0.002 | G_loss: 6.300 | Time: 0.167
+Epoch 11 --> D_loss: 0.002 | G_loss: 6.598 | Time: 0.164
+Epoch 12 --> D_loss: 0.001 | G_loss: 6.837 | Time: 0.160
+Epoch 13 --> D_loss: 0.001 | G_loss: 7.044 | Time: 0.166
+Epoch 14 --> D_loss: 0.001 | G_loss: 7.208 | Time: 0.169
+Epoch 15 --> D_loss: 0.001 | G_loss: 7.300 | Time: 0.161
+Epoch 16 --> D_loss: 0.001 | G_loss: 7.490 | Time: 0.162
+Epoch 17 --> D_loss: 0.001 | G_loss: 7.590 | Time: 0.163
+Epoch 18 --> D_loss: 0.001 | G_loss: 7.749 | Time: 0.164
+Epoch 19 --> D_loss: 0.000 | G_loss: 7.851 | Time: 0.162
+Epoch 20 --> D_loss: 0.000 | G_loss: 7.920 | Time: 0.167
+Epoch 21 --> D_loss: 0.000 | G_loss: 8.036 | Time: 0.171
+Epoch 22 --> D_loss: 0.000 | G_loss: 8.102 | Time: 0.167
+Epoch 23 --> D_loss: 0.000 | G_loss: 8.096 | Time: 0.161
+Epoch 24 --> D_loss: 0.000 | G_loss: 8.167 | Time: 0.160
+Epoch 25 --> D_loss: 0.000 | G_loss: 8.271 | Time: 0.167
+Epoch 26 --> D_loss: 0.000 | G_loss: 8.340 | Time: 0.169
+Epoch 27 --> D_loss: 0.000 | G_loss: 8.359 | Time: 0.166
+Epoch 28 --> D_loss: 0.000 | G_loss: 8.327 | Time: 0.162
+Epoch 29 --> D_loss: 0.000 | G_loss: 8.315 | Time: 0.165
+Epoch 30 --> D_loss: 0.000 | G_loss: 8.344 | Time: 0.161
+Epoch 31 --> D_loss: 0.000 | G_loss: 8.450 | Time: 0.162
+Epoch 32 --> D_loss: 0.000 | G_loss: 8.590 | Time: 0.169
+Epoch 33 --> D_loss: 0.000 | G_loss: 8.699 | Time: 0.165
+Epoch 34 --> D_loss: 0.000 | G_loss: 8.694 | Time: 0.165
+Epoch 35 --> D_loss: 0.000 | G_loss: 8.733 | Time: 0.165
+Epoch 36 --> D_loss: 0.000 | G_loss: 8.722 | Time: 0.162
+Epoch 37 --> D_loss: 0.000 | G_loss: 8.705 | Time: 0.166
+Epoch 38 --> D_loss: 0.000 | G_loss: 8.775 | Time: 0.163
+Epoch 39 --> D_loss: 0.000 | G_loss: 8.861 | Time: 0.173
+Epoch 40 --> D_loss: 0.000 | G_loss: 8.923 | Time: 0.162
+Epoch 41 --> D_loss: 0.000 | G_loss: 9.030 | Time: 0.171
+Epoch 42 --> D_loss: 0.000 | G_loss: 9.118 | Time: 0.162
+Epoch 43 --> D_loss: 0.000 | G_loss: 9.126 | Time: 0.169
+Epoch 44 --> D_loss: 0.000 | G_loss: 9.195 | Time: 0.163
+Epoch 45 --> D_loss: 0.000 | G_loss: 9.304 | Time: 0.164
+Epoch 46 --> D_loss: 0.000 | G_loss: 9.442 | Time: 0.178
+Epoch 47 --> D_loss: 0.000 | G_loss: 9.551 | Time: 0.172
+Epoch 48 --> D_loss: 0.000 | G_loss: 9.643 | Time: 0.177
+Epoch 49 --> D_loss: 0.000 | G_loss: 9.697 | Time: 0.177
+Epoch 50 --> D_loss: 0.000 | G_loss: 9.676 | Time: 0.182
+Epoch 51 --> D_loss: 0.000 | G_loss: 9.674 | Time: 0.178
+Epoch 52 --> D_loss: 0.000 | G_loss: 9.670 | Time: 0.186
+Epoch 53 --> D_loss: 0.000 | G_loss: 9.674 | Time: 0.172
+Epoch 54 --> D_loss: 0.000 | G_loss: 9.662 | Time: 0.176
+Epoch 55 --> D_loss: 0.000 | G_loss: 9.692 | Time: 0.176
+Epoch 56 --> D_loss: 0.000 | G_loss: 9.679 | Time: 0.175
+Epoch 57 --> D_loss: 0.000 | G_loss: 9.605 | Time: 0.177
+Epoch 58 --> D_loss: 0.000 | G_loss: 9.484 | Time: 0.174
+Epoch 59 --> D_loss: 0.000 | G_loss: 9.444 | Time: 0.167
+Epoch 60 --> D_loss: 0.000 | G_loss: 9.510 | Time: 0.165
+Epoch 61 --> D_loss: 0.000 | G_loss: 9.612 | Time: 0.170
+Epoch 62 --> D_loss: 0.000 | G_loss: 9.706 | Time: 0.189
+Epoch 63 --> D_loss: 0.000 | G_loss: 9.771 | Time: 0.168
+Epoch 64 --> D_loss: 0.000 | G_loss: 9.807 | Time: 0.166
+Epoch 65 --> D_loss: 0.000 | G_loss: 9.828 | Time: 0.157
+Epoch 66 --> D_loss: 0.000 | G_loss: 9.865 | Time: 0.162
+Epoch 67 --> D_loss: 0.000 | G_loss: 9.954 | Time: 0.160
+Epoch 68 --> D_loss: 0.000 | G_loss: 10.055 | Time: 0.164
+Epoch 69 --> D_loss: 0.000 | G_loss: 10.143 | Time: 0.159
+Epoch 70 --> D_loss: 0.000 | G_loss: 10.205 | Time: 0.162
+Epoch 71 --> D_loss: 0.000 | G_loss: 10.202 | Time: 0.165
+Epoch 72 --> D_loss: 0.000 | G_loss: 10.099 | Time: 0.163
+Epoch 73 --> D_loss: 0.000 | G_loss: 10.023 | Time: 0.160
+Epoch 74 --> D_loss: 0.000 | G_loss: 9.944 | Time: 0.164
+Epoch 75 --> D_loss: 0.000 | G_loss: 9.981 | Time: 0.167
+Epoch 76 --> D_loss: 0.000 | G_loss: 10.071 | Time: 0.165
+Epoch 77 --> D_loss: 0.000 | G_loss: 10.154 | Time: 0.160
+Epoch 78 --> D_loss: 0.000 | G_loss: 10.201 | Time: 0.163
+Epoch 79 --> D_loss: 0.000 | G_loss: 10.131 | Time: 0.165
+Epoch 80 --> D_loss: 0.000 | G_loss: 10.073 | Time: 0.162
+Epoch 81 --> D_loss: 0.000 | G_loss: 10.103 | Time: 0.164
+Epoch 82 --> D_loss: 0.000 | G_loss: 10.188 | Time: 0.162
+Epoch 83 --> D_loss: 0.000 | G_loss: 10.267 | Time: 0.179
+Epoch 84 --> D_loss: 0.000 | G_loss: 10.291 | Time: 0.168
+Epoch 85 --> D_loss: 0.000 | G_loss: 10.349 | Time: 0.168
+Epoch 86 --> D_loss: 0.000 | G_loss: 10.387 | Time: 0.166
+Epoch 87 --> D_loss: 0.000 | G_loss: 10.336 | Time: 0.179
+Epoch 88 --> D_loss: 0.000 | G_loss: 10.173 | Time: 0.175
+Epoch 89 --> D_loss: 0.000 | G_loss: 10.105 | Time: 0.186
+Epoch 90 --> D_loss: 0.000 | G_loss: 10.125 | Time: 0.171
+Epoch 91 --> D_loss: 0.000 | G_loss: 10.204 | Time: 0.188
+Epoch 92 --> D_loss: 0.000 | G_loss: 10.296 | Time: 0.166
+Epoch 93 --> D_loss: 0.000 | G_loss: 10.411 | Time: 0.164
+Epoch 94 --> D_loss: 0.000 | G_loss: 10.523 | Time: 0.164
+Epoch 95 --> D_loss: 0.000 | G_loss: 10.645 | Time: 0.171
+Epoch 96 --> D_loss: 0.000 | G_loss: 10.766 | Time: 0.185
+Epoch 97 --> D_loss: 0.000 | G_loss: 10.872 | Time: 0.178
+Epoch 98 --> D_loss: 0.000 | G_loss: 10.965 | Time: 0.173
+Epoch 99 --> D_loss: 0.000 | G_loss: 11.040 | Time: 0.205
+Epoch 100 --> D_loss: 0.000 | G_loss: 11.071 | Time: 0.176
+
+Epoch 0 --> D_loss: 1.316 | G_loss: 0.806 | Time: 0.370
+
+Epoch 1 --> D_loss: 1.363 | G_loss: 1.029 | Time: 0.170
+
+Epoch 2 --> D_loss: 1.030 | G_loss: 1.485 | Time: 0.175
+
+Epoch 3 --> D_loss: 0.640 | G_loss: 2.500 | Time: 0.188
+
+Epoch 4 --> D_loss: 0.214 | G_loss: 2.696 | Time: 0.172
+
+Epoch 5 --> D_loss: 0.086 | G_loss: 3.344 | Time: 0.166
+
+Epoch 6 --> D_loss: 0.048 | G_loss: 3.662 | Time: 0.165
+
+Epoch 7 --> D_loss: 0.025 | G_loss: 4.161 | Time: 0.166
+
+Epoch 8 --> D_loss: 0.015 | G_loss: 4.570 | Time: 0.170
+
+Epoch 9 --> D_loss: 0.010 | G_loss: 4.963 | Time: 0.167
+
+Epoch 10 --> D_loss: 0.006 | G_loss: 5.391 | Time: 0.171
+
+Epoch 11 --> D_loss: 0.004 | G_loss: 5.686 | Time: 0.175
+
+Epoch 12 --> D_loss: 0.003 | G_loss: 5.983 | Time: 0.170
+
+Epoch 13 --> D_loss: 0.002 | G_loss: 6.295 | Time: 0.175
+
+Epoch 14 --> D_loss: 0.002 | G_loss: 6.613 | Time: 0.175
+
+Epoch 15 --> D_loss: 0.001 | G_loss: 6.812 | Time: 0.179
+
+Epoch 16 --> D_loss: 0.001 | G_loss: 6.927 | Time: 0.183
+
+Epoch 17 --> D_loss: 0.001 | G_loss: 7.058 | Time: 0.182
+
+Epoch 18 --> D_loss: 0.001 | G_loss: 7.190 | Time: 0.168
+
+Epoch 19 --> D_loss: 0.001 | G_loss: 7.324 | Time: 0.166
+
+Epoch 20 --> D_loss: 0.001 | G_loss: 7.463 | Time: 0.167
+
+Epoch 21 --> D_loss: 0.001 | G_loss: 7.573 | Time: 0.169
+
+Epoch 22 --> D_loss: 0.001 | G_loss: 7.668 | Time: 0.169
+
+Epoch 23 --> D_loss: 0.001 | G_loss: 7.670 | Time: 0.160
+
+Epoch 24 --> D_loss: 0.001 | G_loss: 7.721 | Time: 0.181
+
+Epoch 25 --> D_loss: 0.001 | G_loss: 7.752 | Time: 0.165
+
+Epoch 26 --> D_loss: 0.001 | G_loss: 7.744 | Time: 0.166
+
+Epoch 27 --> D_loss: 0.001 | G_loss: 7.803 | Time: 0.171
+
+Epoch 28 --> D_loss: 0.000 | G_loss: 7.906 | Time: 0.168
+
+Epoch 29 --> D_loss: 0.000 | G_loss: 8.020 | Time: 0.162
+
+Epoch 30 --> D_loss: 0.000 | G_loss: 8.138 | Time: 0.165
+
+Epoch 31 --> D_loss: 0.000 | G_loss: 8.218 | Time: 0.172
+
+Epoch 32 --> D_loss: 0.000 | G_loss: 8.246 | Time: 0.164
+
+Epoch 33 --> D_loss: 0.000 | G_loss: 8.273 | Time: 0.160
+
+Epoch 34 --> D_loss: 0.000 | G_loss: 8.284 | Time: 0.165
+
+Epoch 35 --> D_loss: 0.000 | G_loss: 8.334 | Time: 0.164
+
+Epoch 36 --> D_loss: 0.000 | G_loss: 8.431 | Time: 0.163
+
+Epoch 37 --> D_loss: 0.000 | G_loss: 8.521 | Time: 0.163
+
+Epoch 38 --> D_loss: 0.000 | G_loss: 8.595 | Time: 0.164
+
+Epoch 39 --> D_loss: 0.000 | G_loss: 8.677 | Time: 0.167
+
+Epoch 40 --> D_loss: 0.000 | G_loss: 8.731 | Time: 0.159
+
+Epoch 41 --> D_loss: 0.000 | G_loss: 8.774 | Time: 0.165
+
+Epoch 42 --> D_loss: 0.000 | G_loss: 8.841 | Time: 0.159
+
+Epoch 43 --> D_loss: 0.000 | G_loss: 8.914 | Time: 0.159
+
+Epoch 44 --> D_loss: 0.000 | G_loss: 8.981 | Time: 0.169
+
+Epoch 45 --> D_loss: 0.000 | G_loss: 9.034 | Time: 0.164
+
+Epoch 46 --> D_loss: 0.000 | G_loss: 9.074 | Time: 0.168
+
+Epoch 47 --> D_loss: 0.000 | G_loss: 9.112 | Time: 0.161
+
+Epoch 48 --> D_loss: 0.000 | G_loss: 9.154 | Time: 0.159
+
+Epoch 49 --> D_loss: 0.000 | G_loss: 9.212 | Time: 0.155
+
+Epoch 50 --> D_loss: 0.000 | G_loss: 9.259 | Time: 0.160
