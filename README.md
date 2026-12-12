@@ -1,4 +1,9 @@
 # Paired 3D Model Generation with Conditional Generative Adversarial Networks
+
+## This fork
+
+This fork contains my experimental changes to the [notebook](main.ipynb), [model code](models.py), and [utilities](utils.py). The original PyTorch implementation, paper, training notes and result figures below are from the [upstream project](https://github.com/cihanongun/3D-CGAN).
+
 Code for "[Paired 3D Model Generation with Conditional Generative Adversarial Networks](https://arxiv.org/abs/1808.03082)" published in ECCV 2018 - 3D Reconstruction in the Wild Workshop
 
 [arXiv link](https://arxiv.org/abs/1808.03082)
@@ -14,3 +19,4 @@ This is an up to date re-implementation of the paper with PyTorch 1.5 (the origi
 | <img src="./figures/chair2_a.png" height=400 > | <img src="./figures/chair2_b.png" height=400 > |
 | **Results for condition 0, 1, 2, 3 and intersection** | **Results for condition 0, 1, 2, 3 and intersection** |
 | <img src="./figures/chair4_a.png" height=300 > | <img src="./figures/chair4_b.png" height=300 > |
+
