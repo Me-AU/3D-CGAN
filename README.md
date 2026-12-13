@@ -2,7 +2,31 @@
 
 ## This fork
 
-This fork contains my experimental changes to the [notebook](main.ipynb), [model code](models.py), and [utilities](utils.py). The original PyTorch implementation, paper, training notes and result figures below are from the [upstream project](https://github.com/cihanongun/3D-CGAN).
+I adapted the PyTorch generator and discriminator to exchange meshes as batches of vertex coordinates. One easy-to-miss interface detail is the shape of a single prediction. A one-item batch produces a scalar score because the discriminator squeezes singleton dimensions.
+
+- [Model changes](https://github.com/Me-AU/3D-CGAN/commit/23d26eb3a3c728d8924154c9349fb49be698ca9b) pair a condition vector with generated coordinates. See [the reviewed model definitions](https://github.com/Me-AU/3D-CGAN/blob/5bdaa5d52b55501e6feb1765b6a146cc6e533b30/models.py).
+- I updated the [mesh loading and error handling utilities](https://github.com/Me-AU/3D-CGAN/commit/8b315dcdc79b838f148f9be1af94af74fb5a5df6) and [notebook input handling](https://github.com/Me-AU/3D-CGAN/commit/0f6f7b9c4df8119490b115e3bf9b95db7a997985). The [reviewed notebook revision](https://github.com/Me-AU/3D-CGAN/commit/5bdaa5d52b55501e6feb1765b6a146cc6e533b30) also includes a label-smoothing experiment.
+
+### Check the interface on CPU
+
+The [shared check](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md#geometry-adaptation-checks) runs the model classes at revision `5bdaa5d` with untrained weights, reduced hidden layers and random input tensors. All coordinates and scores were finite.
+
+| Batch size | Generator output | Discriminator output |
+|---:|---|---|
+| 1 | `(1, 3140, 3)` | scalar `()` |
+| 2 | `(2, 3140, 3)` | vector `(2,)` |
+
+Use the [shared script](https://github.com/Me-AU/Me-AU/blob/main/geometry-smoke-check.py) in a checkout of Me-AU/Me-AU with CPU PyTorch, Git and two full local clones containing the reviewed revisions. Create the scratch directory first.
+
+```sh
+python -B geometry-smoke-check.py PATH_TO_SPIRALNET_CLONE PATH_TO_3D_CGAN_CLONE --scratch-root PATH_TO_SCRATCH_DIRECTORY
+```
+
+This checks tensor shapes and ranges. Training stability, model quality and improvements over the paper remain unmeasured.
+
+## Original 3D-CGAN project
+
+Credit for the method belongs to the paper's authors. The following training notes and result figures come from [the upstream PyTorch implementation](https://github.com/cihanongun/3D-CGAN).
 
 Code for "[Paired 3D Model Generation with Conditional Generative Adversarial Networks](https://arxiv.org/abs/1808.03082)" published in ECCV 2018 - 3D Reconstruction in the Wild Workshop
 
