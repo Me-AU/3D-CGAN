@@ -2,7 +2,7 @@
 
 ## This fork
 
-I adapted the PyTorch generator and discriminator to exchange meshes as batches of vertex coordinates. One easy-to-miss interface detail is the shape of a single prediction. A one-item batch produces a scalar score because the discriminator squeezes singleton dimensions.
+I adapted this PyTorch project across the notebook, mesh loader, model interfaces and error handling. I changed how the generator and discriminator exchanged batches of vertex coordinates. Testing with a single mesh revealed a detail that matters for the last batch of a dataset. The discriminator squeezes singleton dimensions, so a one-item batch returns a scalar score.
 
 - [Model changes](https://github.com/Me-AU/3D-CGAN/commit/23d26eb3a3c728d8924154c9349fb49be698ca9b) pair a condition vector with generated coordinates. See [the reviewed model definitions](https://github.com/Me-AU/3D-CGAN/blob/5bdaa5d52b55501e6feb1765b6a146cc6e533b30/models.py).
 - I updated the [mesh loading and error handling utilities](https://github.com/Me-AU/3D-CGAN/commit/8b315dcdc79b838f148f9be1af94af74fb5a5df6) and [notebook input handling](https://github.com/Me-AU/3D-CGAN/commit/0f6f7b9c4df8119490b115e3bf9b95db7a997985). The [reviewed notebook revision](https://github.com/Me-AU/3D-CGAN/commit/5bdaa5d52b55501e6feb1765b6a146cc6e533b30) also includes a label-smoothing experiment.
@@ -43,4 +43,3 @@ This is an up to date re-implementation of the paper with PyTorch 1.5 (the origi
 | <img src="./figures/chair2_a.png" height=400 > | <img src="./figures/chair2_b.png" height=400 > |
 | **Results for condition 0, 1, 2, 3 and intersection** | **Results for condition 0, 1, 2, 3 and intersection** |
 | <img src="./figures/chair4_a.png" height=300 > | <img src="./figures/chair4_b.png" height=300 > |
-
