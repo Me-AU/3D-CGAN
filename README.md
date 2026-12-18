@@ -2,9 +2,11 @@
 
 ## This fork
 
-For a conditional mesh experiment I changed the notebook’s data loader and PyTorch interfaces so that each set of 3D coordinates stays paired with its condition. The generator combines noise with that condition to produce vertices. The discriminator receives a flattened mesh and its condition and returns a score.
+In conditional 3D generation, the model needs to learn which shape goes with each input. I adapted the notebook and PyTorch data loader to keep each mesh paired with its conditioning vector.
 
-A CPU check caught a problem with the final batch. The discriminator calls `squeeze()` on an output shaped `(batch, 1)`. With two examples the result has shape `(2,)`. With one, both dimensions disappear. A training loop expecting one score per mesh can fail on the very last example.
+I changed the PyTorch interfaces so the generator receives noise and a condition, and the discriminator scores each flattened mesh alongside its condition.
+
+**What happens if the last batch contains one mesh?** My CPU check revealed a change in output shape. The discriminator calls `squeeze()` on an output shaped `(batch, 1)`. With two examples the result has shape `(2,)`. With one, both dimensions disappear. A training loop expecting one score per mesh can fail on the very last example.
 
 - [Model changes](https://github.com/Me-AU/3D-CGAN/commit/23d26eb3a3c728d8924154c9349fb49be698ca9b) pair a condition vector with generated coordinates. See [the reviewed model definitions](https://github.com/Me-AU/3D-CGAN/blob/5bdaa5d52b55501e6feb1765b6a146cc6e533b30/models.py).
 - I updated the [mesh loading and error handling utilities](https://github.com/Me-AU/3D-CGAN/commit/8b315dcdc79b838f148f9be1af94af74fb5a5df6) and [notebook input handling](https://github.com/Me-AU/3D-CGAN/commit/0f6f7b9c4df8119490b115e3bf9b95db7a997985). The [reviewed notebook revision](https://github.com/Me-AU/3D-CGAN/commit/5bdaa5d52b55501e6feb1765b6a146cc6e533b30) also includes a label-smoothing experiment.
