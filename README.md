@@ -2,7 +2,7 @@
 
 ## This fork
 
-I adapted the notebook’s mesh loader and the PyTorch interfaces for conditional mesh generation. The generator combines noise with a condition vector and returns 3D vertices. The discriminator flattens each mesh and pairs it with its condition to produce a score.
+For a conditional mesh experiment I changed the notebook’s data loader and PyTorch interfaces so that each set of 3D coordinates stays paired with its condition. The generator combines noise with that condition to produce vertices. The discriminator receives a flattened mesh and its condition and returns a score.
 
 A CPU check caught a problem with the final batch. The discriminator calls `squeeze()` on an output shaped `(batch, 1)`. With two examples the result has shape `(2,)`. With one, both dimensions disappear. A training loop expecting one score per mesh can fail on the very last example.
 
