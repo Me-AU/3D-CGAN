@@ -2,9 +2,9 @@
 
 ## This fork
 
-In conditional 3D generation, the model needs to learn which shape goes with each input. I adapted the notebook and PyTorch data loader to keep each mesh paired with its conditioning vector.
+A mesh and its conditioning vector must stay paired all the way from the dataset to the discriminator. I adapted the notebook and PyTorch data loader in this fork so that each training example carries both.
 
-I changed the PyTorch interfaces so the generator receives noise and a condition, and the discriminator scores each flattened mesh alongside its condition.
+I changed the generator interface to accept a condition alongside random noise. I updated the discriminator to score the flattened mesh together with its condition. I used an untrained network to check the shape of those scores before they reach the training loop.
 
 **What happens if the last batch contains one mesh?** My CPU check revealed a change in output shape. The discriminator calls `squeeze()` on an output shaped `(batch, 1)`. With two examples the result has shape `(2,)`. With one, both dimensions disappear. A training loop expecting one score per mesh can fail on the very last example.
 
