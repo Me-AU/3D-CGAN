@@ -1,14 +1,12 @@
-# 3D-CGAN · Pairing 3D shapes with conditioning vectors in PyTorch
-
-<a name="paired-3d-model-generation-with-conditional-generative-adversarial-networks"></a>
+# Paired 3D Model Generation with Conditional Generative Adversarial Networks
 
 ## This fork
 
-In a conditional GAN, the generator needs to know which shape to produce and the discriminator needs to see the condition it should judge that shape against. I adapted the PyTorch loader and notebook in this fork to keep each mesh paired with its conditioning vector.
+A mesh and its conditioning vector must stay paired all the way from the dataset to the discriminator. I adapted the notebook and PyTorch data loader in this fork so that each training example carries both.
 
-I passed the condition into the generator alongside random noise and changed the discriminator to score it together with the flattened mesh. Before training, I checked what an untrained network would return on the last batch.
+I changed the generator interface to accept a condition alongside random noise. I updated the discriminator to score the flattened mesh together with its condition. I used an untrained network to check the shape of those scores before they reach the training loop.
 
-**The final mesh can change the shape of the output.** The discriminator calls `squeeze()` on a tensor shaped `(batch, 1)`. With two examples, my CPU check returned a vector of shape `(2,)`. With one example, both dimensions disappeared. Any training loop expecting a vector must handle that last case.
+**What happens if the last batch contains one mesh?** My CPU check revealed a change in output shape. The discriminator calls `squeeze()` on an output shaped `(batch, 1)`. With two examples the result has shape `(2,)`. With one, both dimensions disappear. A training loop expecting one score per mesh can fail on the very last example.
 
 - [Model changes](https://github.com/Me-AU/3D-CGAN/commit/23d26eb3a3c728d8924154c9349fb49be698ca9b) pair a condition vector with generated coordinates. See [the reviewed model definitions](https://github.com/Me-AU/3D-CGAN/blob/5bdaa5d52b55501e6feb1765b6a146cc6e533b30/models.py).
 - I updated the [mesh loading and error handling utilities](https://github.com/Me-AU/3D-CGAN/commit/8b315dcdc79b838f148f9be1af94af74fb5a5df6) and [notebook input handling](https://github.com/Me-AU/3D-CGAN/commit/0f6f7b9c4df8119490b115e3bf9b95db7a997985). The [reviewed notebook revision](https://github.com/Me-AU/3D-CGAN/commit/5bdaa5d52b55501e6feb1765b6a146cc6e533b30) also includes a label-smoothing experiment.
